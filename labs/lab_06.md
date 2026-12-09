@@ -5,6 +5,8 @@
 - **Use the Semi-Automatic Classification Plugin (SCP) for supervised image classification**
 - **Classify Sentinel-2 tiles for Graz, Austria**
 - **Export a classified land cover raster of Graz with 4 land cover classes**
+- **Calculate NDVI and NDWI indices using QGIS Raster Calculator**
+
 
 You can find the SCP documentation [here](https://semiautomaticclassificationmanual.readthedocs.io/en/latest/)
 
