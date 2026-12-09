@@ -37,7 +37,7 @@ Our lecture slides provide basic theoretical insights into GIS concepts. They wo
 - [Lecture 03: Vector Digitization & Spatial Queries](lectures/lab_03_theory.pdf)
 - [Lecture 04: Network Analysis](lectures/lab_04_theory.pdf)
 - [Lecture 05: Park Suitability Analysis in NYC](lectures/lab_05_theory.pdf)
-- [Lecture 06: Supervised Image Classification](lectures/lab_06.md)
+- [Lecture 06: Supervised Image Classification & Spectral Indices](lectures/lab_06.md)
 
 ---
 
@@ -51,7 +51,7 @@ Our lab exercises offer step-by-step guidelines that cover real-world GIS topics
 - [Lab 03: Vector Digitization & Spatial Queries](labs/lab_03.md)
 - [Lab 04: Network Analysis](labs/lab_04.md)
 - [Lab 05: Park Suitability Analysis in NYC](labs/lab_05.md)
-- [Lab 06: Supervised Image Classification](labs/lab_06.md)
+- [Lab 06: Supervised Image Classification & Spectral Indices](labs/lab_06.md)
 
 ---
 
