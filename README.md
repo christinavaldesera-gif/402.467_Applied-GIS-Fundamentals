@@ -37,7 +37,7 @@ Our lecture slides provide basic theoretical insights into GIS concepts. They wo
 - [Lecture 03: Vector Digitization & Spatial Queries](lectures/lab_03_theory.pdf)
 - [Lecture 04: Network Analysis](lectures/lab_04_theory.pdf)
 - [Lecture 05: Park Suitability Analysis in NYC](lectures/lab_05_theory.pdf)
-- [Lecture 06: Supervised Image Classification & Spectral Indices](lectures/lab_06.md)
+- [Lecture 06: Supervised Image Classification & Spectral Indices](lectures/lab_06_theory.pdf)
 
 ---
 
