@@ -1,4 +1,4 @@
-# Lab 06: Supervised Image Classification in QGIS using SCP
+# Lab 06: Supervised Image Classification & Spectral Indices
 
 ## 🎯Learning Objectives
 
@@ -127,9 +127,8 @@ When you are satisfied, proceed to the full classification step.
   Compare with known land cover, spectral signature consistency, spatial patterns and accuracy metrics if reference data are available.
 </details>
 
-8️⃣ **Calculate NDVI and NDWI indices**
-**NDVI**
-- Open your saved GeoTIFF file
+8️⃣ **Calculate NDVI**
+- Use the original NIR & red band layers
 - Open QGIS Raster Calculator via `Raster` > `Raster Calculator`
 - To calculate **NDVI**, adjust the expression below according to your tile:
 
@@ -142,7 +141,8 @@ here: `"tile_02_B04@1"` is the Near-Infrared band and `"tile_02_B03@1"` is the R
 - Choose the `Greens` color ramp. Higher vegetation values will appear dark green and lower values will appear light green to white
 - Select `Equal Interval`, then press `Apply` and `OK`
 
-**NDWI**
+9️⃣**Calculate NDWI**
+- Use the original NIR & green band layers
 - Load the `B02` band
 - To calculate **NDWI**, adjust the expression below according to your tile:
 
